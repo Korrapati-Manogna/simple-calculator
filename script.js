@@ -9,7 +9,9 @@ function calculate(operation) {
     }
     else if (operation === "subtract") {
         result = a - b;
-    }
+    }else if (operation === "multiply") {
+    result = a * b;
+}
 
     document.getElementById("result").innerHTML =
         "Result: " + result;
